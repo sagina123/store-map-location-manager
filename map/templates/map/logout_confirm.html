@@ -1,0 +1,22 @@
+{% extends 'map/base.html' %}
+
+{% block title %}Logout Confirmation{% endblock %}
+
+{% block nav_links %}
+{% include 'map/dashboard_nav.html' %}
+{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>Confirm Logout</h2>
+    <p>Are you sure you want to log out?</p>
+    <form method="post" action="{% url 'logout_confirm' %}">
+        {% csrf_token %}
+        <div style="margin-top: 1rem;">
+            <button type="submit" class="btn-primary" style="background-color: #dc3545;">Logout</button>
+            <a href="{% url 'welcome' %}" class="btn-secondary"
+                style="margin-left: 1rem; text-decoration: none; padding: 0.8rem 1.5rem; border-radius: 4px; background-color: #6c757d; color: white;">Cancel</a>
+        </div>
+    </form>
+</div>
+{% endblock %}

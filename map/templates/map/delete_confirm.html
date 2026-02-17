@@ -1,0 +1,22 @@
+{% extends 'map/base.html' %}
+
+{% block title %}Delete Store - Store Map{% endblock %}
+
+{% block nav_links %}
+{% include 'map/dashboard_nav.html' %}
+{% endblock %}
+
+{% block content %}
+<div class="card" style="max-width: 500px;">
+    <h2>Confirm Delete</h2>
+    <p>Are you sure you want to delete the store "<b>{{ store.name }}</b>"? This action cannot be undone.</p>
+
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit" class="btn-primary" style="background: #ef4444; border: none;">Yes, Delete Store</button>
+        <div class="form-footer">
+            <a href="{% url 'welcome' %}">Cancel and go back</a>
+        </div>
+    </form>
+</div>
+{% endblock %}

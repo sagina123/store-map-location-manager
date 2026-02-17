@@ -1,0 +1,22 @@
+{% extends 'map/base.html' %}
+
+{% block title %}Login{% endblock %}
+
+{% block nav_links %}
+<a href="{% url 'signup' %}" class="btn-primary">Sign Up</a>
+{% endblock %}
+
+{% block content %}
+<div class="card">
+
+    <h2>Login</h2>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Login</button>
+    </form>
+    <div class="form-footer">
+        New here? <a href="{% url 'signup' %}">Create an account</a>
+    </div>
+</div>
+{% endblock %}

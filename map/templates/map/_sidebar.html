@@ -1,0 +1,12 @@
+<div class="sidebar">
+    <h3>Menu</h3>
+    <a href="{% url 'welcome' %}"
+        class="sidebar-btn {% if request.resolver_match.url_name == 'welcome' %}active{% endif %}">Dashboard</a>
+    <a href="{% url 'map' %}"
+        class="sidebar-btn {% if request.resolver_match.url_name == 'map' %}active{% endif %}">View Map</a>
+    <a href="{% url 'add_store' %}"
+        class="sidebar-btn {% if request.resolver_match.url_name == 'add_store' %}active{% endif %}">Add Store</a>
+    <a href="{% url 'manage_stores' %}"
+        class="sidebar-btn {% if request.resolver_match.url_name == 'manage_stores' %}active{% endif %}">Manage
+        Stores</a>
+</div>

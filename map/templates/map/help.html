@@ -1,0 +1,20 @@
+{% extends 'map/base.html' %}
+
+{% block title %}Help - Store Map{% endblock %}
+
+{% block nav_links %}
+{% include 'map/dashboard_nav.html' %}
+{% endblock %}
+
+{% block content %}
+<div class="card" style="max-width: 800px; text-align: left;">
+    <h1>Help Center</h1>
+    <p>Welcome to the help center. Here you can find guides on how to manage your locations.</p>
+
+    <h3>Dashboard Overview</h3>
+    <p>Your dashboard gives you a quick summary of your active map layers and saved locations.</p>
+
+    <h3>Managing Locations</h3>
+    <p>You can add, edit, or remove locations from the locations tab.</p>
+</div>
+{% endblock %}
